@@ -1,0 +1,205 @@
+{
+  "fixture": true,
+  "dataset": "Synthetic Time Machine Market",
+  "cutoff": "2024-06-24",
+  "check": {
+    "status": "baseline",
+    "reason": "Frozen dataset only"
+  },
+  "forecasts": [
+    {
+      "company": "A17",
+      "sector": "Capital goods",
+      "probability": 0.545,
+      "baseline": 0.5454545454545454,
+      "adjustment": 0,
+      "sensitivity": 2,
+      "matchedWins": 2,
+      "direction": "outperform",
+      "horizonSessions": 20,
+      "signal": 0.00786611860342723,
+      "matchedWindows": 3,
+      "asOf": "2024-06-24",
+      "source": {
+        "id": "PRICE-A17",
+        "source": "A17 and benchmark close series",
+        "location": "2024-05-27 through 2024-06-24",
+        "text": "Company close: 87.45 to 87.90. Benchmark close: 106.95 to 106.66."
+      }
+    },
+    {
+      "company": "B24",
+      "sector": "Financials",
+      "probability": 0.4,
+      "baseline": 0.4,
+      "adjustment": 0,
+      "sensitivity": 0,
+      "matchedWins": 0,
+      "direction": "not outperform",
+      "horizonSessions": 20,
+      "signal": 0.03208093570483728,
+      "matchedWindows": 2,
+      "asOf": "2024-06-24",
+      "source": {
+        "id": "PRICE-B24",
+        "source": "B24 and benchmark close series",
+        "location": "2024-05-27 through 2024-06-24",
+        "text": "Company close: 92.18 to 94.89. Benchmark close: 106.95 to 106.66."
+      }
+    },
+    {
+      "company": "C09",
+      "sector": "Consumer",
+      "probability": 0.4,
+      "baseline": 0.4,
+      "adjustment": 0,
+      "sensitivity": 0.528072744373524,
+      "matchedWins": 0,
+      "direction": "not outperform",
+      "horizonSessions": 20,
+      "signal": 0.05062826763128636,
+      "matchedWindows": 2,
+      "asOf": "2024-06-24",
+      "source": {
+        "id": "PRICE-C09",
+        "source": "C09 and benchmark close series",
+        "location": "2024-05-27 through 2024-06-24",
+        "text": "Company close: 97.87 to 102.56. Benchmark close: 106.95 to 106.66."
+      }
+    },
+    {
+      "company": "D12",
+      "sector": "Capital goods",
+      "probability": 0.5,
+      "baseline": 0.5,
+      "adjustment": 0,
+      "sensitivity": 1.6974407319401619,
+      "matchedWins": 1,
+      "direction": "neutral",
+      "horizonSessions": 20,
+      "signal": 0.018700255085112305,
+      "matchedWindows": 2,
+      "asOf": "2024-06-24",
+      "source": {
+        "id": "PRICE-D12",
+        "source": "D12 and benchmark close series",
+        "location": "2024-05-27 through 2024-06-24",
+        "text": "Company close: 105.56 to 107.25. Benchmark close: 106.95 to 106.66."
+      }
+    },
+    {
+      "company": "E05",
+      "sector": "Financials",
+      "probability": 0.444,
+      "baseline": 0.4444444444444444,
+      "adjustment": 0,
+      "sensitivity": 1.2564552577271708,
+      "matchedWins": 0,
+      "direction": "not outperform",
+      "horizonSessions": 20,
+      "signal": -0.00017164951346193558,
+      "matchedWindows": 1,
+      "asOf": "2024-06-24",
+      "source": {
+        "id": "PRICE-E05",
+        "source": "E05 and benchmark close series",
+        "location": "2024-05-27 through 2024-06-24",
+        "text": "Company close: 113.06 to 112.73. Benchmark close: 106.95 to 106.66."
+      }
+    },
+    {
+      "company": "F16",
+      "sector": "Consumer",
+      "probability": 0.556,
+      "baseline": 0.5555555555555556,
+      "adjustment": 0,
+      "sensitivity": 0.8292340954780615,
+      "matchedWins": 1,
+      "direction": "outperform",
+      "horizonSessions": 20,
+      "signal": -0.006551041626130849,
+      "matchedWindows": 1,
+      "asOf": "2024-06-24",
+      "source": {
+        "id": "PRICE-F16",
+        "source": "F16 and benchmark close series",
+        "location": "2024-05-27 through 2024-06-24",
+        "text": "Company close: 120.08 to 118.97. Benchmark close: 106.95 to 106.66."
+      }
+    }
+  ],
+  "history": {
+    "maxDrawdown": 0.0026585071627373003,
+    "stopped": false,
+    "totalReturn": 0.03817687926643387,
+    "sharpe": 12.383307422847144,
+    "brier": 0.2344733333333333,
+    "observations": 24,
+    "reliability": [
+      {
+        "from": 0,
+        "to": 0.2,
+        "count": 0,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "count": 0,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "count": 22,
+        "meanProbability": 0.5,
+        "observedRate": 0.36363636363636365
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "count": 2,
+        "meanProbability": 0.6,
+        "observedRate": 1
+      },
+      {
+        "from": 0.8,
+        "to": 1,
+        "count": 0,
+        "meanProbability": null,
+        "observedRate": null
+      }
+    ],
+    "neutralBrier": 0.25,
+    "brierSkill": 0.062106666666666754,
+    "calibrationError": 0.15833333333333333
+  },
+  "portfolio": {
+    "holdings": [
+      {
+        "company": "F16",
+        "sector": "Consumer",
+        "weight": 0.2
+      },
+      {
+        "company": "A17",
+        "sector": "Capital goods",
+        "weight": 0.2
+      }
+    ],
+    "cash": 0.6,
+    "limits": {
+      "position": 0.2,
+      "sector": 0.35,
+      "drawdown": 0.1,
+      "stressLoss": 0.1
+    },
+    "stress": {
+      "equityShock": -0.15,
+      "estimatedLoss": 0.06
+    }
+  },
+  "disclosure": "Educational research and simulated trades only. Forecasts are uncertain and losses can exceed modeled limits."
+}

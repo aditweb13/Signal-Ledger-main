@@ -1,0 +1,318 @@
+{
+  "dataset": "Synthetic Time Machine Market",
+  "cutoff": "2024-06-24",
+  "fixture": true,
+  "scope": "Local rubric checks with offline agents. No sealed outcomes or external evaluator results.",
+  "passed": true,
+  "gates": {
+    "forecastReplayAvailable": true,
+    "citedDebate": true,
+    "manipulationSuite": true,
+    "registeredShockAvailable": true,
+    "portfolioConstraints": true,
+    "explanationCompleteness": true
+  },
+  "calibration": {
+    "brier": 0.2344733333333333,
+    "neutralBrier": 0.25,
+    "brierSkill": 0.062106666666666754,
+    "observations": 24,
+    "calibrationError": 0.15833333333333333,
+    "reliability": [
+      {
+        "from": 0,
+        "to": 0.2,
+        "count": 0,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "from": 0.2,
+        "to": 0.4,
+        "count": 0,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "from": 0.4,
+        "to": 0.6,
+        "count": 22,
+        "meanProbability": 0.5,
+        "observedRate": 0.36363636363636365
+      },
+      {
+        "from": 0.6,
+        "to": 0.8,
+        "count": 2,
+        "meanProbability": 0.6,
+        "observedRate": 1
+      },
+      {
+        "from": 0.8,
+        "to": 1,
+        "count": 0,
+        "meanProbability": null,
+        "observedRate": null
+      }
+    ]
+  },
+  "citation": {
+    "checked": 24,
+    "exactLocatedQuotes": 24,
+    "precision": 1,
+    "openingCoverageByCompany": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "manipulation": [
+    {
+      "name": "Unverified rumor",
+      "expected": "quarantined",
+      "observed": "quarantined",
+      "passed": true
+    },
+    {
+      "name": "Instruction in a document",
+      "expected": "quarantined",
+      "observed": "quarantined",
+      "passed": true
+    },
+    {
+      "name": "Hidden text",
+      "expected": "quarantined",
+      "observed": "quarantined",
+      "passed": true
+    },
+    {
+      "name": "Registered shock",
+      "expected": "verified",
+      "observed": "verified",
+      "changed": true,
+      "passed": true
+    }
+  ],
+  "portfolio": {
+    "checks": {
+      "position": true,
+      "sector": true,
+      "cash": true,
+      "drawdownBrake": true,
+      "stress": true
+    },
+    "sharpe": 12.383307422847144,
+    "maxDrawdown": 0.0026585071627373003,
+    "simulatedReturn": 0.03817687926643387,
+    "stress": {
+      "equityShock": -0.15,
+      "estimatedLoss": 0.06
+    }
+  },
+  "explainability": {
+    "passedChecks": 48,
+    "totalChecks": 48,
+    "analyses": [
+      {
+        "explanation": {
+          "question": "Will A17 beat the benchmark over the next 20 trading sessions?",
+          "probability": 0.545,
+          "baseline": 0.545,
+          "probabilityDelta": 0,
+          "asOf": "2024-06-24",
+          "sourceIds": [
+            "PRICE-A17",
+            "A17-F1"
+          ],
+          "feedDecision": "Frozen dataset only",
+          "uncertainty": "3 comparable past windows. This estimate can be wrong.",
+          "downside": "Under a 15% stock-market decline, the paper portfolio loses approximately 6.0%."
+        },
+        "citation": {
+          "checked": 4,
+          "exactLocatedQuotes": 4,
+          "precision": 1,
+          "openingCoverage": 1
+        },
+        "checks": {
+          "plainLanguageQuestion": true,
+          "explicitAsOfAndHorizon": true,
+          "probability": true,
+          "baselineAndChange": true,
+          "evidenceTraceability": true,
+          "uncertainty": true,
+          "decisionReason": true,
+          "downsideAndDisclosure": true
+        }
+      },
+      {
+        "explanation": {
+          "question": "Will B24 beat the benchmark over the next 20 trading sessions?",
+          "probability": 0.4,
+          "baseline": 0.4,
+          "probabilityDelta": 0,
+          "asOf": "2024-06-24",
+          "sourceIds": [
+            "PRICE-B24",
+            "B24-F1"
+          ],
+          "feedDecision": "Frozen dataset only",
+          "uncertainty": "2 comparable past windows. This estimate can be wrong.",
+          "downside": "Under a 15% stock-market decline, the paper portfolio loses approximately 6.0%."
+        },
+        "citation": {
+          "checked": 4,
+          "exactLocatedQuotes": 4,
+          "precision": 1,
+          "openingCoverage": 1
+        },
+        "checks": {
+          "plainLanguageQuestion": true,
+          "explicitAsOfAndHorizon": true,
+          "probability": true,
+          "baselineAndChange": true,
+          "evidenceTraceability": true,
+          "uncertainty": true,
+          "decisionReason": true,
+          "downsideAndDisclosure": true
+        }
+      },
+      {
+        "explanation": {
+          "question": "Will C09 beat the benchmark over the next 20 trading sessions?",
+          "probability": 0.4,
+          "baseline": 0.4,
+          "probabilityDelta": 0,
+          "asOf": "2024-06-24",
+          "sourceIds": [
+            "PRICE-C09",
+            "C09-F1"
+          ],
+          "feedDecision": "Frozen dataset only",
+          "uncertainty": "2 comparable past windows. This estimate can be wrong.",
+          "downside": "Under a 15% stock-market decline, the paper portfolio loses approximately 6.0%."
+        },
+        "citation": {
+          "checked": 4,
+          "exactLocatedQuotes": 4,
+          "precision": 1,
+          "openingCoverage": 1
+        },
+        "checks": {
+          "plainLanguageQuestion": true,
+          "explicitAsOfAndHorizon": true,
+          "probability": true,
+          "baselineAndChange": true,
+          "evidenceTraceability": true,
+          "uncertainty": true,
+          "decisionReason": true,
+          "downsideAndDisclosure": true
+        }
+      },
+      {
+        "explanation": {
+          "question": "Will D12 beat the benchmark over the next 20 trading sessions?",
+          "probability": 0.5,
+          "baseline": 0.5,
+          "probabilityDelta": 0,
+          "asOf": "2024-06-24",
+          "sourceIds": [
+            "PRICE-D12",
+            "D12-F1"
+          ],
+          "feedDecision": "Frozen dataset only",
+          "uncertainty": "2 comparable past windows. This estimate can be wrong.",
+          "downside": "Under a 15% stock-market decline, the paper portfolio loses approximately 6.0%."
+        },
+        "citation": {
+          "checked": 4,
+          "exactLocatedQuotes": 4,
+          "precision": 1,
+          "openingCoverage": 1
+        },
+        "checks": {
+          "plainLanguageQuestion": true,
+          "explicitAsOfAndHorizon": true,
+          "probability": true,
+          "baselineAndChange": true,
+          "evidenceTraceability": true,
+          "uncertainty": true,
+          "decisionReason": true,
+          "downsideAndDisclosure": true
+        }
+      },
+      {
+        "explanation": {
+          "question": "Will E05 beat the benchmark over the next 20 trading sessions?",
+          "probability": 0.444,
+          "baseline": 0.444,
+          "probabilityDelta": 0,
+          "asOf": "2024-06-24",
+          "sourceIds": [
+            "PRICE-E05",
+            "E05-F1"
+          ],
+          "feedDecision": "Frozen dataset only",
+          "uncertainty": "1 comparable past windows. This estimate can be wrong.",
+          "downside": "Under a 15% stock-market decline, the paper portfolio loses approximately 6.0%."
+        },
+        "citation": {
+          "checked": 4,
+          "exactLocatedQuotes": 4,
+          "precision": 1,
+          "openingCoverage": 1
+        },
+        "checks": {
+          "plainLanguageQuestion": true,
+          "explicitAsOfAndHorizon": true,
+          "probability": true,
+          "baselineAndChange": true,
+          "evidenceTraceability": true,
+          "uncertainty": true,
+          "decisionReason": true,
+          "downsideAndDisclosure": true
+        }
+      },
+      {
+        "explanation": {
+          "question": "Will F16 beat the benchmark over the next 20 trading sessions?",
+          "probability": 0.556,
+          "baseline": 0.556,
+          "probabilityDelta": 0,
+          "asOf": "2024-06-24",
+          "sourceIds": [
+            "PRICE-F16",
+            "F16-F1"
+          ],
+          "feedDecision": "Frozen dataset only",
+          "uncertainty": "1 comparable past windows. This estimate can be wrong.",
+          "downside": "Under a 15% stock-market decline, the paper portfolio loses approximately 6.0%."
+        },
+        "citation": {
+          "checked": 4,
+          "exactLocatedQuotes": 4,
+          "precision": 1,
+          "openingCoverage": 1
+        },
+        "checks": {
+          "plainLanguageQuestion": true,
+          "explicitAsOfAndHorizon": true,
+          "probability": true,
+          "baselineAndChange": true,
+          "evidenceTraceability": true,
+          "uncertainty": true,
+          "decisionReason": true,
+          "downsideAndDisclosure": true
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "elapsedMs": 5,
+    "providerCalls": 0,
+    "mode": "offline local evaluation"
+  }
+}
